@@ -1,0 +1,20 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+finagent/backend/venv/
+finagent/backend/__pycache__/
+finagent/backend/.env
+
+# Node
+node_modules/
+.next/
+.env.local
+finagent/frontend/node_modules/
+finagent/frontend/.next/
+finagent/frontend/.env.local
+
+# General
+.DS_Store
+*.log
